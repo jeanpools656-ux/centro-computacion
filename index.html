@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNova Academy | Centro de Computación y Capacitación Digital</title>
+  <!-- Metaetiquetas SEO -->
+  <meta name="description" content="Centro de computación con cursos prácticos de ofimática, programación web, diseño gráfico y soporte técnico. Horarios flexibles e inscripción en línea." />
+  <meta name="keywords" content="centro de computación, cursos de informática, clases de programación, ofimática, soporte técnico, inscripción cursos" />
+  <meta name="author" content="Grupo 8 - Centro de Computación" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación (únicamente las 5 secciones obligatorias) -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">TechNova <span>Academy</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Productos o Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. INICIO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
+      <span class="badge">Inscripciones Abiertas 2026</span>
+      <h1>Impulsa tu futuro digital en nuestro Centro de Computación</h1>
+      <p>Aprende herramientas tecnológicas con clases 100% prácticas, laboratorios equipados y horarios flexibles para estudiantes y profesionales.</p>
+      <div class="hero-buttons">
+        <a href="#servicios" class="btn btn-primary">Ver Cursos y Horarios</a>
+        <a href="#contacto" class="btn btn-secondary">Inscribirme Ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. NOSOTROS -->
+  <section id="nosotros" class="section">
+    <div class="container">
+      <h2 class="section-title">Nosotros</h2>
+      <p class="section-subtitle">Formación tecnológica accesible, actualizada y orientada a la práctica real.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Nuestra Misión</h3>
+          <p>Capacitar a jóvenes, estudiantes y emprendedores en competencias digitales esenciales mediante metodología práctica y acompañamiento personalizado.</p>
+        </div>
+        <div class="about-card">
+          <h3>Nuestra Visión</h3>
+          <p>Ser el centro de capacitación informática referente de la comunidad por la calidad de sus docentes, equipamiento moderno y resultados académicos.</p>
+        </div>
+        <div class="about-card">
+          <h3>¿Por qué elegirnos?</h3>
+          <p>Grupos reducidos, una computadora por estudiante, certificados de aprobación y horarios diseñados para adaptarse a tus estudios o trabajo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PRODUCTOS O SERVICIOS (Cursos y Horarios del Grupo 8) -->
+  <section id="servicios" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Productos o Servicios</h2>
+      <p class="section-subtitle">Explora nuestra oferta de cursos de computación y elige el horario que mejor se adapte a ti.</p>
+
+      <!-- Catálogo de Cursos -->
+      <h3 class="subsection-title">Nuestros Cursos</h3>
+      <div class="courses-grid">
+        <article class="course-card">
+          <div class="course-tag">Básico - Intermedio</div>
+          <h4>Ofimática Profesional</h4>
+          <p>Domina Word, Excel con fórmulas y tablas dinámicas, y presentaciones efectivas en PowerPoint.</p>
+          <ul class="course-meta">
+            <li><strong>Duración:</strong> 6 semanas</li>
+            <li><strong>Modalidad:</strong> Presencial</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline" onclick="seleccionarCurso('Ofimática Profesional')">Inscribirse</a>
+        </article>
+
+        <article class="course-card">
+          <div class="course-tag">Alta Demanda</div>
+          <h4>Desarrollo Web desde Cero</h4>
+          <p>Aprende a estructurar páginas con HTML5, diseñar con CSS3 y dar interactividad con JavaScript básico.</p>
+          <ul class="course-meta">
+            <li><strong>Duración:</strong> 8 semanas</li>
+            <li><strong>Modalidad:</strong> Presencial</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline" onclick="seleccionarCurso('Desarrollo Web desde Cero')">Inscribirse</a>
+        </article>
+
+        <article class="course-card">
+          <div class="course-tag">Técnico</div>
+          <h4>Mantenimiento y Ensamblaje de PC</h4>
+          <p>Diagnóstico de fallas, limpieza preventiva, instalación de sistemas operativos y armado de equipos.</p>
+          <ul class="course-meta">
+            <li><strong>Duración:</strong> 6 semanas</li>
+            <li><strong>Modalidad:</strong> Presencial</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline" onclick="seleccionarCurso('Mantenimiento y Ensamblaje de PC')">Inscribirse</a>
+        </article>
+
+        <article class="course-card">
+          <div class="course-tag">Creativo</div>
+          <h4>Diseño Gráfico Digital</h4>
+          <p>Creación de piezas publicitarias, edición de imágenes e identidad visual para redes sociales.</p>
+          <ul class="course-meta">
+            <li><strong>Duración:</strong> 6 semanas</li>
+            <li><strong>Modalidad:</strong> Presencial</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline" onclick="seleccionarCurso('Diseño Gráfico Digital')">Inscribirse</a>
+        </article>
+      </div>
+
+      <!-- Tabla de Horarios -->
+      <h3 class="subsection-title">Horarios Disponibles</h3>
+      <div class="table-wrapper">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Turno</th>
+              <th>Días</th>
+              <th>Horario</th>
+              <th>Cursos Disponibles</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Mañana</strong></td>
+              <td>Lunes, Miércoles y Viernes</td>
+              <td>08:30 - 10:30</td>
+              <td>Ofimática Profesional / Desarrollo Web</td>
+            </tr>
+            <tr>
+              <td><strong>Tarde</strong></td>
+              <td>Martes y Jueves</td>
+              <td>15:00 - 17:30</td>
+              <td>Mantenimiento de PC / Diseño Gráfico</td>
+            </tr>
+            <tr>
+              <td><strong>Nocturno</strong></td>
+              <td>Lunes a Jueves</td>
+              <td>18:30 - 20:00</td>
+              <td>Ofimática Profesional / Desarrollo Web</td>
+            </tr>
+            <tr>
+              <td><strong>Intensivo Sábados</strong></td>
+              <td>Sábados</td>
+              <td>09:00 - 13:00</td>
+              <td>Todos los cursos</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALERÍA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <h2 class="section-title">Galería</h2>
+      <p class="section-subtitle">Conoce nuestros laboratorios de cómputo, talleres prácticos y ambiente de aprendizaje.</p>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Laboratorio de programación y desarrollo web" />
+          <figcaption>Laboratorio de Programación Web</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Estudiantes recibiendo asesoría práctica" />
+          <figcaption>Clases Prácticas Guiadas</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=80" alt="Taller de hardware y soporte técnico" />
+          <figcaption>Taller de Hardware y Soporte</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACTO (Incluye Formulario de Inscripción y Enlaces Externos) -->
+  <section id="contacto" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Contacto e Inscripciones</h2>
+      <p class="section-subtitle">Completa el formulario de inscripción o comunícate directamente por nuestros canales oficiales.</p>
+
+      <div class="contact-grid">
+        <!-- Formulario de Inscripción -->
+        <form id="formInscripcion" class="inscription-form">
+          <h3>Formulario de Inscripción</h3>
+
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana María Gómez" required />
+
+          <label for="correo">Correo electrónico *</label>
+          <input type="email" id="correo" name="correo" placeholder="Ej. correo@ejemplo.com" required />
+
+          <label for="telefono">Teléfono / WhatsApp *</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Ej. 0991234567" required />
+
+          <label for="curso">Curso de interés *</label>
+          <select id="curso" name="curso" required>
+            <option value="">-- Selecciona un curso --</option>
+            <option value="Ofimática Profesional">Ofimática Profesional</option>
+            <option value="Desarrollo Web desde Cero">Desarrollo Web desde Cero</option>
+            <option value="Mantenimiento y Ensamblaje de PC">Mantenimiento y Ensamblaje de PC</option>
+            <option value="Diseño Gráfico Digital">Diseño Gráfico Digital</option>
+          </select>
+
+          <label for="horario">Horario preferido *</label>
+          <select id="horario" name="horario" required>
+            <option value="">-- Selecciona un horario --</option>
+            <option value="Mañana (08:30 - 10:30)">Mañana (08:30 - 10:30)</option>
+            <option value="Tarde (15:00 - 17:30)">Tarde (15:00 - 17:30)</option>
+            <option value="Nocturno (18:30 - 20:00)">Nocturno (18:30 - 20:00)</option>
+            <option value="Intensivo Sábados (09:00 - 13:00)">Intensivo Sábados (09:00 - 13:00)</option>
+          </select>
+
+          <label for="mensaje">Consulta adicional (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="3" placeholder="¿Tienes alguna duda sobre requisitos o fechas de inicio?"></textarea>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar Inscripción</button>
+          <p id="formFeedback" class="feedback-msg" aria-live="polite"></p>
+        </form>
+
+        <!-- Información y Enlaces Externos Obligatorios -->
+        <div class="contact-info">
+          <h3>Información del Centro</h3>
+          <p><strong>Dirección:</strong> Av. Universitaria y Calle Tecnología, Edificio Central, Piso 2.</p>
+          <p><strong>Atención:</strong> Lunes a Sábado de 08:00 a 20:00</p>
+          <p><strong>Correo:</strong> info@technovaacademy.edu.ec</p>
+
+          <h4>Síguenos y contáctanos</h4>
+          <p>Haz clic en cualquiera de nuestros enlaces externos para ver promociones o escribirnos:</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn fb">Facebook Oficial</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn ig">Instagram Oficial</a>
+            <a href="https://wa.me/593999999999?text=Hola,%20deseo%20información%20sobre%20los%20cursos%20del%20Centro%20de%20Computación" target="_blank" rel="noopener noreferrer" class="social-btn wa">Escribir por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 TechNova Academy - Centro de Computación | Proyecto Web Grupo 8</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
